@@ -119,8 +119,9 @@ def write_bookmarks(bookmarks, bookmarks_file, skip_knowledge)
       actions[key][:variables] = { action: key.to_s }
     end
 
-    # Opening in pinboard website requires a bit more information
+    # Opening in pinboard website or copying requires a bit more information
     actions[:pinboard_site][:variables][:title] = bookmark['description']
+    actions[:copy_url][:variables][:title] = bookmark['description']
 
     # Populate modifiers
     modifiers = {

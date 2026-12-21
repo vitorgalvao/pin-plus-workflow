@@ -6,6 +6,82 @@
 	<string>com.vitorgalvao.alfred.pinplus</string>
 	<key>connections</key>
 	<dict>
+		<key>2175FFDC-D3E5-4EAE-8D21-90E8921C11F0</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>98DE37CB-BE4C-4637-94C9-7B570EE52D53</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>54B9C78F-B3F0-48A6-85EE-469FDE055BE6</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>AFA58F8F-A0CD-42D5-A91A-AF1DF5314B49</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>A720FC8C-1C96-4C82-84BC-BAF7503920D6</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>27EE6197-41D8-4614-B371-E84D46B7B6DF</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>6753AF74-E200-429F-A942-9AD24713457E</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>9D30A5AD-662A-461B-AB87-DA9F83DB5F3F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>6EA65D58-5667-4FEB-A3B0-A075404431D4</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+			<dict>
+				<key>destinationuid</key>
+				<string>6B35EA5A-BA7A-494F-AAA1-094179AF6965</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>sourceoutputuid</key>
+				<string>897E815E-4FC7-4BCA-91A2-D675C7070842</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>27EE6197-41D8-4614-B371-E84D46B7B6DF</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>2B67AFF0-0412-4E9B-88CE-ADF345434F52</key>
 		<array>
 			<dict>
@@ -47,29 +123,6 @@
 				<false/>
 			</dict>
 		</array>
-		<key>51173530-985F-468F-90DC-B37CC651F01A</key>
-		<array>
-			<dict>
-				<key>destinationuid</key>
-				<string>63BFE2ED-8406-43CD-8D9E-B92207F8F738</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-			<dict>
-				<key>destinationuid</key>
-				<string>700D9E72-F8D4-4DC2-8A5E-E78DD2A72A7A</string>
-				<key>modifiers</key>
-				<integer>0</integer>
-				<key>modifiersubtext</key>
-				<string></string>
-				<key>vitoclose</key>
-				<false/>
-			</dict>
-		</array>
 		<key>63BFE2ED-8406-43CD-8D9E-B92207F8F738</key>
 		<array>
 			<dict>
@@ -81,6 +134,19 @@
 				<string></string>
 				<key>sourceoutputuid</key>
 				<string>EED64F19-BE23-4767-8EEB-AB7DA5278BFC</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>6B35EA5A-BA7A-494F-AAA1-094179AF6965</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>63BFE2ED-8406-43CD-8D9E-B92207F8F738</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -125,7 +191,7 @@
 			</dict>
 			<dict>
 				<key>destinationuid</key>
-				<string>51173530-985F-468F-90DC-B37CC651F01A</string>
+				<string>700D9E72-F8D4-4DC2-8A5E-E78DD2A72A7A</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -156,6 +222,19 @@
 				<string></string>
 				<key>sourceoutputuid</key>
 				<string>78844A0F-A50E-4945-B008-118FFED81DC1</string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>700D9E72-F8D4-4DC2-8A5E-E78DD2A72A7A</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>2175FFDC-D3E5-4EAE-8D21-90E8921C11F0</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
 				<key>vitoclose</key>
 				<false/>
 			</dict>
@@ -227,6 +306,32 @@
 				<false/>
 			</dict>
 		</array>
+		<key>98DE37CB-BE4C-4637-94C9-7B570EE52D53</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>9D30A5AD-662A-461B-AB87-DA9F83DB5F3F</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
 		<key>A0E45AB0-74B7-4C7E-8A56-B6B4E0D84722</key>
 		<array>
 			<dict>
@@ -245,6 +350,19 @@
 			<dict>
 				<key>destinationuid</key>
 				<string>746C53B7-21CF-4B6D-8557-54523EA81DF4</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>AFA58F8F-A0CD-42D5-A91A-AF1DF5314B49</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -297,6 +415,19 @@
 			<dict>
 				<key>destinationuid</key>
 				<string>F575A0BC-7BDD-44EE-828A-AD3B6F1E074B</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>63BFE2ED-8406-43CD-8D9E-B92207F8F738</string>
 				<key>modifiers</key>
 				<integer>0</integer>
 				<key>modifiersubtext</key>
@@ -371,6 +502,24 @@
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>tasksettings</key>
+				<dict>
+					<key>javascript_code</key>
+					<string>q=location.href;if(document.getSelection){d=document.getSelection();}else{d='';};p=document.title;void(open('https://pinboard.in/add?showtags=yes&amp;url='+encodeURIComponent(q)+'&amp;description='+encodeURIComponent(d)+'&amp;title='+encodeURIComponent(p),'Pinboard','toolbar=no,scrollbars=yes,width=750,height=700'));</string>
+				</dict>
+				<key>taskuid</key>
+				<string>com.alfredapp.automation.extras/web-browsers/frontmost-browser/frontmost.tabs.current.run.javascript</string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.automation.task</string>
+			<key>uid</key>
+			<string>746C53B7-21CF-4B6D-8557-54523EA81DF4</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>argumenttype</key>
 				<integer>2</integer>
 				<key>keyword</key>
@@ -388,24 +537,6 @@
 			<string>alfred.workflow.input.keyword</string>
 			<key>uid</key>
 			<string>A47E38E8-87FB-42B7-A966-4CFC5B0798FF</string>
-			<key>version</key>
-			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>tasksettings</key>
-				<dict>
-					<key>javascript_code</key>
-					<string>q=location.href;if(document.getSelection){d=document.getSelection();}else{d='';};p=document.title;void(open('https://pinboard.in/add?showtags=yes&amp;url='+encodeURIComponent(q)+'&amp;description='+encodeURIComponent(d)+'&amp;title='+encodeURIComponent(p),'Pinboard','toolbar=no,scrollbars=yes,width=750,height=700'));</string>
-				</dict>
-				<key>taskuid</key>
-				<string>com.alfredapp.automation.extras/web-browsers/frontmost-browser/frontmost.tabs.current.run.javascript</string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.automation.task</string>
-			<key>uid</key>
-			<string>746C53B7-21CF-4B6D-8557-54523EA81DF4</string>
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
@@ -441,27 +572,20 @@
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>concurrently</key>
-				<false/>
-				<key>escaping</key>
-				<integer>102</integer>
-				<key>script</key>
-				<string>require "#{Dir.pwd}/pinplus.rb"
-
-add_unread(ARGV[0], ARGV[1])</string>
-				<key>scriptargtype</key>
-				<integer>1</integer>
-				<key>scriptfile</key>
-				<string></string>
-				<key>type</key>
-				<integer>2</integer>
+				<key>tasksettings</key>
+				<dict>
+					<key>out_format</key>
+					<string>url_tab_title</string>
+				</dict>
+				<key>taskuid</key>
+				<string>com.alfredapp.automation.extras/web-browsers/frontmost-browser/frontmost.tabs.current</string>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.action.script</string>
+			<string>alfred.workflow.automation.task</string>
 			<key>uid</key>
-			<string>348262A6-0298-49B4-A582-AF48C527E471</string>
+			<string>9066848D-DBFB-4B04-954A-D0F998360A39</string>
 			<key>version</key>
-			<integer>2</integer>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -497,20 +621,27 @@ add_unread(ARGV[0], ARGV[1])</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>tasksettings</key>
-				<dict>
-					<key>out_format</key>
-					<string>url_tab_title</string>
-				</dict>
-				<key>taskuid</key>
-				<string>com.alfredapp.automation.extras/web-browsers/frontmost-browser/frontmost.tabs.current</string>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>require "#{Dir.pwd}/pinplus.rb"
+
+add_unread(ARGV[0], ARGV[1])</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>2</integer>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.automation.task</string>
+			<string>alfred.workflow.action.script</string>
 			<key>uid</key>
-			<string>9066848D-DBFB-4B04-954A-D0F998360A39</string>
+			<string>348262A6-0298-49B4-A582-AF48C527E471</string>
 			<key>version</key>
-			<integer>1</integer>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -532,6 +663,35 @@ add_unread(ARGV[0], ARGV[1])</string>
 			<string>BF585652-D2BD-4906-BEB9-0AC2A215899A</string>
 			<key>version</key>
 			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>action</key>
+				<integer>0</integer>
+				<key>argument</key>
+				<integer>0</integer>
+				<key>focusedappvariable</key>
+				<false/>
+				<key>focusedappvariablename</key>
+				<string></string>
+				<key>hotkey</key>
+				<integer>0</integer>
+				<key>hotmod</key>
+				<integer>0</integer>
+				<key>leftcursor</key>
+				<false/>
+				<key>modsmode</key>
+				<integer>0</integer>
+				<key>relatedAppsMode</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.trigger.hotkey</string>
+			<key>uid</key>
+			<string>EFCEA4B6-8BAA-4509-AD10-EDA3CF3DF3EB</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -579,35 +739,6 @@ print JSON.parse(File.read(Unread_bookmarks_json))['items'].map { |item| item['a
 			<string>A0E45AB0-74B7-4C7E-8A56-B6B4E0D84722</string>
 			<key>version</key>
 			<integer>1</integer>
-		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>action</key>
-				<integer>0</integer>
-				<key>argument</key>
-				<integer>0</integer>
-				<key>focusedappvariable</key>
-				<false/>
-				<key>focusedappvariablename</key>
-				<string></string>
-				<key>hotkey</key>
-				<integer>0</integer>
-				<key>hotmod</key>
-				<integer>0</integer>
-				<key>leftcursor</key>
-				<false/>
-				<key>modsmode</key>
-				<integer>0</integer>
-				<key>relatedAppsMode</key>
-				<integer>0</integer>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.trigger.hotkey</string>
-			<key>uid</key>
-			<string>EFCEA4B6-8BAA-4509-AD10-EDA3CF3DF3EB</string>
-			<key>version</key>
-			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -688,6 +819,23 @@ show_bookmarks(All_bookmarks_json)</string>
 			<string>2B67AFF0-0412-4E9B-88CE-ADF345434F52</string>
 			<key>version</key>
 			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argument</key>
+				<string>{query}</string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>98DE37CB-BE4C-4637-94C9-7B570EE52D53</string>
+			<key>version</key>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -806,9 +954,114 @@ show_bookmarks(All_bookmarks_json)</string>
 			<key>type</key>
 			<string>alfred.workflow.output.clipboard</string>
 			<key>uid</key>
-			<string>51173530-985F-468F-90DC-B37CC651F01A</string>
+			<string>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</string>
 			<key>version</key>
 			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>conditions</key>
+				<array>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:link_format}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>plain</string>
+						<key>outputlabel</key>
+						<string>Plain URL</string>
+						<key>uid</key>
+						<string>54B9C78F-B3F0-48A6-85EE-469FDE055BE6</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:link_format}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>markdown</string>
+						<key>outputlabel</key>
+						<string>Markdown</string>
+						<key>uid</key>
+						<string>A720FC8C-1C96-4C82-84BC-BAF7503920D6</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:link_format}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>bbcode</string>
+						<key>outputlabel</key>
+						<string>BBCode</string>
+						<key>uid</key>
+						<string>6753AF74-E200-429F-A942-9AD24713457E</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:link_format}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>orgmode</string>
+						<key>outputlabel</key>
+						<string>Org Mode</string>
+						<key>uid</key>
+						<string>6EA65D58-5667-4FEB-A3B0-A075404431D4</string>
+					</dict>
+					<dict>
+						<key>inputstring</key>
+						<string>{var:link_format}</string>
+						<key>matchcasesensitive</key>
+						<false/>
+						<key>matchmode</key>
+						<integer>0</integer>
+						<key>matchstring</key>
+						<string>html</string>
+						<key>outputlabel</key>
+						<string>HTML</string>
+						<key>uid</key>
+						<string>897E815E-4FC7-4BCA-91A2-D675C7070842</string>
+					</dict>
+				</array>
+				<key>elselabel</key>
+				<string></string>
+				<key>hideelse</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.conditional</string>
+			<key>uid</key>
+			<string>2175FFDC-D3E5-4EAE-8D21-90E8921C11F0</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argument</key>
+				<string>[{var:title}]({query})</string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>AFA58F8F-A0CD-42D5-A91A-AF1DF5314B49</string>
+			<key>version</key>
+			<integer>1</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -864,6 +1117,36 @@ action_unread(ENV['unread_action'], ARGV[0])</string>
 			<string>alfred.workflow.utility.conditional</string>
 			<key>uid</key>
 			<string>63BFE2ED-8406-43CD-8D9E-B92207F8F738</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>unstackview</key>
+				<false/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.hidealfred</string>
+			<key>uid</key>
+			<string>700D9E72-F8D4-4DC2-8A5E-E78DD2A72A7A</string>
+			<key>version</key>
+			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>argument</key>
+				<string>[url='{query}']{var:title}[/url]</string>
+				<key>passthroughargument</key>
+				<false/>
+				<key>variables</key>
+				<dict/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.argument</string>
+			<key>uid</key>
+			<string>27EE6197-41D8-4614-B371-E84D46B7B6DF</string>
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
@@ -950,15 +1233,60 @@ show_bookmarks(Unread_bookmarks_json)</string>
 		<dict>
 			<key>config</key>
 			<dict>
-				<key>unstackview</key>
+				<key>argument</key>
+				<string>[[{var:title}][{query}]]</string>
+				<key>passthroughargument</key>
 				<false/>
+				<key>variables</key>
+				<dict/>
 			</dict>
 			<key>type</key>
-			<string>alfred.workflow.utility.hidealfred</string>
+			<string>alfred.workflow.utility.argument</string>
 			<key>uid</key>
-			<string>700D9E72-F8D4-4DC2-8A5E-E78DD2A72A7A</string>
+			<string>9D30A5AD-662A-461B-AB87-DA9F83DB5F3F</string>
 			<key>version</key>
 			<integer>1</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>ObjC.import("AppKit")
+
+function envVar(varName) {
+  return $.NSProcessInfo
+    .processInfo
+    .environment
+    .objectForKey(varName).js
+}
+
+function run(argv) {
+  const url = argv[0]
+  const html = `&lt;a href="${url}"&gt;${envVar("title")}&lt;/a&gt;`
+  const pboard = $.NSPasteboard.generalPasteboard
+
+  pboard.clearContents
+  // Setting both will allow apps to use what’s appropriate for them
+  pboard.setStringForType(html, "public.html")
+  pboard.setStringForType(url, "public.utf8-plain-text")
+}</string>
+				<key>scriptargtype</key>
+				<integer>1</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>7</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>6B35EA5A-BA7A-494F-AAA1-094179AF6965</string>
+			<key>version</key>
+			<integer>2</integer>
 		</dict>
 		<dict>
 			<key>config</key>
@@ -1052,6 +1380,27 @@ tell application id "com.runningwithcrayons.Alfred" to run trigger bookmarkstype
 		<dict>
 			<key>config</key>
 			<dict>
+				<key>matchmode</key>
+				<integer>1</integer>
+				<key>matchstring</key>
+				<string>:.*</string>
+				<key>regexcaseinsensitive</key>
+				<false/>
+				<key>regexmultiline</key>
+				<false/>
+				<key>replacestring</key>
+				<string></string>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.utility.replace</string>
+			<key>uid</key>
+			<string>743EE796-A6F9-4AFF-BF52-0995A72025D9</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
 				<key>argument</key>
 				<string>{var:api_key}</string>
 				<key>passthroughargument</key>
@@ -1103,27 +1452,6 @@ tell application id "com.runningwithcrayons.Alfred" to run trigger bookmarkstype
 			<key>version</key>
 			<integer>1</integer>
 		</dict>
-		<dict>
-			<key>config</key>
-			<dict>
-				<key>matchmode</key>
-				<integer>1</integer>
-				<key>matchstring</key>
-				<string>:.*</string>
-				<key>regexcaseinsensitive</key>
-				<false/>
-				<key>regexmultiline</key>
-				<false/>
-				<key>replacestring</key>
-				<string></string>
-			</dict>
-			<key>type</key>
-			<string>alfred.workflow.utility.replace</string>
-			<key>uid</key>
-			<string>743EE796-A6F9-4AFF-BF52-0995A72025D9</string>
-			<key>version</key>
-			<integer>2</integer>
-		</dict>
 	</array>
 	<key>readme</key>
 	<string>## Usage
@@ -1153,16 +1481,30 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 			<key>note</key>
 			<string>Run unread action</string>
 			<key>xpos</key>
-			<real>990</real>
+			<real>1410</real>
 			<key>ypos</key>
 			<real>695</real>
 		</dict>
 		<key>17571892-E517-4940-8F74-0CAD55A5938D</key>
 		<dict>
 			<key>xpos</key>
-			<real>990</real>
+			<real>930</real>
 			<key>ypos</key>
-			<real>1075</real>
+			<real>1205</real>
+		</dict>
+		<key>2175FFDC-D3E5-4EAE-8D21-90E8921C11F0</key>
+		<dict>
+			<key>xpos</key>
+			<real>660</real>
+			<key>ypos</key>
+			<real>670</real>
+		</dict>
+		<key>27EE6197-41D8-4614-B371-E84D46B7B6DF</key>
+		<dict>
+			<key>xpos</key>
+			<real>830</real>
+			<key>ypos</key>
+			<real>755</real>
 		</dict>
 		<key>2B67AFF0-0412-4E9B-88CE-ADF345434F52</key>
 		<dict>
@@ -1190,23 +1532,23 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 		<key>4968ACBA-1F88-4B24-ADC5-458E87E049A5</key>
 		<dict>
 			<key>xpos</key>
-			<real>800</real>
+			<real>740</real>
 			<key>ypos</key>
-			<real>1105</real>
-		</dict>
-		<key>51173530-985F-468F-90DC-B37CC651F01A</key>
-		<dict>
-			<key>xpos</key>
-			<real>660</real>
-			<key>ypos</key>
-			<real>695</real>
+			<real>1235</real>
 		</dict>
 		<key>63BFE2ED-8406-43CD-8D9E-B92207F8F738</key>
 		<dict>
 			<key>xpos</key>
-			<real>890</real>
+			<real>1310</real>
 			<key>ypos</key>
 			<real>725</real>
+		</dict>
+		<key>6B35EA5A-BA7A-494F-AAA1-094179AF6965</key>
+		<dict>
+			<key>xpos</key>
+			<real>790</real>
+			<key>ypos</key>
+			<real>890</real>
 		</dict>
 		<key>6F415838-BBDD-460D-8389-C5292566442A</key>
 		<dict>
@@ -1218,18 +1560,18 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 		<key>700D9E72-F8D4-4DC2-8A5E-E78DD2A72A7A</key>
 		<dict>
 			<key>xpos</key>
-			<real>890</real>
+			<real>575</real>
 			<key>ypos</key>
-			<real>830</real>
+			<real>725</real>
 		</dict>
 		<key>743EE796-A6F9-4AFF-BF52-0995A72025D9</key>
 		<dict>
 			<key>note</key>
 			<string>Pinboard username from token</string>
 			<key>xpos</key>
-			<real>700</real>
+			<real>640</real>
 			<key>ypos</key>
-			<real>1105</real>
+			<real>1235</real>
 		</dict>
 		<key>746C53B7-21CF-4B6D-8557-54523EA81DF4</key>
 		<dict>
@@ -1245,9 +1587,9 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 			<key>note</key>
 			<string>Flush cache</string>
 			<key>xpos</key>
-			<real>850</real>
+			<real>790</real>
 			<key>ypos</key>
-			<real>910</real>
+			<real>1040</real>
 		</dict>
 		<key>8DC58A3C-6774-4B9F-BC7D-0891C9A648F4</key>
 		<dict>
@@ -1268,18 +1610,32 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 		<key>965BA49B-7AC1-43F3-8602-1F02FCC74695</key>
 		<dict>
 			<key>xpos</key>
-			<real>570</real>
+			<real>510</real>
 			<key>ypos</key>
-			<real>940</real>
+			<real>1070</real>
 		</dict>
 		<key>9768284A-74B9-40F3-95B1-F30F25B273CD</key>
 		<dict>
 			<key>note</key>
 			<string>Remove the " -" patterns which can be in titles but makes Pinboard ignore a word in search</string>
 			<key>xpos</key>
-			<real>890</real>
+			<real>830</real>
 			<key>ypos</key>
-			<real>1105</real>
+			<real>1235</real>
+		</dict>
+		<key>98DE37CB-BE4C-4637-94C9-7B570EE52D53</key>
+		<dict>
+			<key>xpos</key>
+			<real>830</real>
+			<key>ypos</key>
+			<real>635</real>
+		</dict>
+		<key>9D30A5AD-662A-461B-AB87-DA9F83DB5F3F</key>
+		<dict>
+			<key>xpos</key>
+			<real>830</real>
+			<key>ypos</key>
+			<real>820</real>
 		</dict>
 		<key>A0E45AB0-74B7-4C7E-8A56-B6B4E0D84722</key>
 		<dict>
@@ -1294,6 +1650,13 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 			<real>45</real>
 			<key>ypos</key>
 			<real>40</real>
+		</dict>
+		<key>AFA58F8F-A0CD-42D5-A91A-AF1DF5314B49</key>
+		<dict>
+			<key>xpos</key>
+			<real>830</real>
+			<key>ypos</key>
+			<real>695</real>
 		</dict>
 		<key>BBA7D5B8-BDF1-4669-B928-461708E18DDF</key>
 		<dict>
@@ -1312,9 +1675,9 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 		<key>D0C612E1-159B-4476-8920-0DCF4A15DAD8</key>
 		<dict>
 			<key>xpos</key>
-			<real>660</real>
+			<real>600</real>
 			<key>ypos</key>
-			<real>910</real>
+			<real>1040</real>
 		</dict>
 		<key>DC6DE0A7-2311-4F8C-A1A8-457DC074F1EA</key>
 		<dict>
@@ -1323,12 +1686,19 @@ Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey
 			<key>ypos</key>
 			<real>475</real>
 		</dict>
+		<key>E689EB3B-F7E2-4456-8538-F0DADEC9CAF2</key>
+		<dict>
+			<key>xpos</key>
+			<real>950</real>
+			<key>ypos</key>
+			<real>665</real>
+		</dict>
 		<key>E9EFBA2A-E725-4B63-8657-5389E9364274</key>
 		<dict>
 			<key>xpos</key>
-			<real>570</real>
+			<real>510</real>
 			<key>ypos</key>
-			<real>1105</real>
+			<real>1235</real>
 		</dict>
 		<key>EFCEA4B6-8BAA-4509-AD10-EDA3CF3DF3EB</key>
 		<dict>
@@ -1639,6 +2009,44 @@ Changes come into effect on next cache update.</string>
 			<string>popupbutton</string>
 			<key>variable</key>
 			<string>unread_action</string>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>default</key>
+				<string>plain</string>
+				<key>pairs</key>
+				<array>
+					<array>
+						<string>Plain URL</string>
+						<string>plain</string>
+					</array>
+					<array>
+						<string>Markdown</string>
+						<string>markdown</string>
+					</array>
+					<array>
+						<string>HTML</string>
+						<string>html</string>
+					</array>
+					<array>
+						<string>BBCode</string>
+						<string>bbcode</string>
+					</array>
+					<array>
+						<string>Org Mode</string>
+						<string>orgmode</string>
+					</array>
+				</array>
+			</dict>
+			<key>description</key>
+			<string>Style to copy link in.</string>
+			<key>label</key>
+			<string>Copy Format</string>
+			<key>type</key>
+			<string>popupbutton</string>
+			<key>variable</key>
+			<string>link_format</string>
 		</dict>
 		<dict>
 			<key>config</key>
