@@ -1234,7 +1234,7 @@ show_bookmarks(Unread_bookmarks_json)</string>
 			<key>config</key>
 			<dict>
 				<key>argument</key>
-				<string>[[{var:title}][{query}]]</string>
+				<string>[[{query}][{var:title}]]</string>
 				<key>passthroughargument</key>
 				<false/>
 				<key>variables</key>
